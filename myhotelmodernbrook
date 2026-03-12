@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en"
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Htel Modern Brook</title>
+
+<style>
+
+body{
+font-family : Arial, sans-serif;
+margin:0;
+background:#f5f5f5;
+}
+
+header{
+background:#111;
+colour:white;
+paddling:20px
+text-align:center;
+}
+
+nav{
+background:#caa40;
+paddling:10px;
+text-alighn:center;
+}
+
+nav a{
+color:whitw;
+margin:15px;
+text-decoration:none;
+fomt-weight:bold;
+}
+
+.hero{
+background:url("https://images.unspalsh.com/photo-1504674900247-0877df9cc836");
+background-size:cover;
+color:white;
+text-align:center;
+padding:120px 20px;
+}
+
+.hero h1{
+font-size:48px;
+}
+.btn{
+backgroung:#caa400;
+color:white;
+padding:12px 25px:
+border:none;
+text-decoration:none;
+font-size:18px;
+}
+
+.section{
+paddling:40px;
+max-width:1100px;
+margin:auto;}
+
+.menu-category{
+margin-bottom:30px;
+}
+
+.menu-category h2{
+color:#caa400;
+}
+
+menu-item{
+display:flex;
+justify-content:space-between;
+paddling:8px 0;
+border-bottom:1px solid #ddd;
+}
+
+footer{
+backround:#111;
+color:white;
+text-align;center;
+padding:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Hotel Modern Brook</h1>
+<p>Deicious Meal . refreshing Drinks . affordable rooms</p>
+</header>
+
+<nav>
+<a href="#menu">menu<//a>
+<a href="#accommodation">Accomodatin</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<selection class="hero">
+<h1>welcome to hotel moden brook</h1>
+<p>Enjoy great food and comfortable accommodation</p>
+<a class="btn" href="menu">View Menu</a>
+</section>
+
+<section id="menu" class="section">
+
+<h1>Our menu</h1>
+
+<div class="menu-category">
+<h2>Hot Beverage</h2>
+
+<div class="menu-item"><span>African tea>/span><span><Ksh 50</span></div>
+<div class="menu-item"><span>Masala tea</span><span><Ksh 70</span></div>
+<div class="menu-item"><span>Ginger tea</span><span><Ksh 70</span></div>
+<div class="menu-item"><span>Lemon tea</span><spam><ksh 60</span></div>
+<div class="menu-item"><span>White chocolate</span><span>ksh 80</span></div>
+<div class="menu-item"><span>Cofee white</span><span>ksh 70</span></div>
+<div class="menu-item"><span>coffee black</span><span>ksh 50</span></div>
+
+</div>
+
+<div class="menu-category">
+<h2>cold beverage">/h2
+
+<div class="menu-item"><span>Cocktail juice</span><span><ksh 150</span></div>
+<div class="menu-item"><span>Fresh Juice</span><span><ksh 100</span></div>
+<div class="menu-item"><span>Fruit Juice</span><span><ksh 150</span></div>
+
+</div>
+
+<div class="menu-category">
+<h2>choma zone</h2>
+
+<div class="menu-item"><span>Full kuku choma</span><span><ksh 1200</span></div>
+<div class="menu-item"><span>1/2 kuku choma</span><span><ksh 600</span></div>
+<div class="menu-item"><span>1kg Mbuzi choma</span><span><ksh 1200</span></div>
+
+</div>
+
+<div class="menu-category">
+<h2>Accompaniment</h2>
+
+<div class="menu-item"><span>Ugali</span><span>ksh 50</span></div>
+<div class="menu-item"><span>chapati</span><span><ksh 50</span></div>
+<div class="menu-item"><span>French fries</span><span><ksh 150</span></div>
+<div class="menu-item"><span>Pilau</span><span><ksh 200</span></div>
+
+</div> 
+
+</section>
+
+<section id="accommodation" class="section">
+
+<h1>Accommodation</h1>
+
+<p>hotel modern brook offers comfortable and affodable rooms for travellers and guests.</p>
+
+<ul>
+<li>Clean rooms</li>
+<li>Affordable rates</li>
+<li>24/7 service</li>
+<li>Food availble</li>
+</ul>
+
+</section>
+
+<section id="contact" class="section">
+
+<h1>contact us</h1>
+
+<p><strong>Phone:</strong>0750696323</p>
+<p><strong>Location:</strong>MWEA, KENYA</P>
+
+<a class="btn" href="https://wa.me/254750696323">Order on whatsapp</a>
+
+</section>
+
+<footer>
+
+<p>@ 2026 Hotel Modern Brook</p>
+<p>www.myhotelmodernbrook.com</p>
+
+</footer>
+
+</body>
+</html>
